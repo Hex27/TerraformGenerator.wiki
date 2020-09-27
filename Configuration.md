@@ -1,10 +1,10 @@
-**heightmap.mountain-frequency ( 0.002f )**
+**heightmap.mountain-frequency ( 0.002 )**
 
 The frequency at which mountains spawn. A higher value leads to more, but smaller, mountains. A lower value leads to larger, but rarer, mountains.
 ***
 
 
-**heightmap.oceanic-frequency ( 0.001f )**
+**heightmap.oceanic-frequency ( 0.001 )**
 
 The frequency at which oceans spawn. A higher value leads to more, but smaller, oceans. A lower value leads to larger, but rarer, oceans.
 ***
@@ -21,12 +21,12 @@ any air at this value and below will be filled with water. This value is also us
 Any ocean with an ocean floor at 35 or below will be considered a deep sea biome. This is important for spawning Monuments. 
 ***
 
-**biome.temperature-frequency ( 0.001f )**
+**biome.temperature-frequency ( 0.001 )**
 
 The frequency for biome temperature. Normally edited together with moisture frequency. A higher frequency means more, but smaller, hot biomes.
 ***
 
-**biome.moisture-frequency ( 0.001f )**
+**biome.moisture-frequency ( 0.001 )**
 
 The frequency for biome moisture. Normally edited together with temperature frequency. A higher frequency means more, but smaller, wet biomes.
 ***
