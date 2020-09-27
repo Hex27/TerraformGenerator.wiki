@@ -113,517 +113,126 @@ Unused. Same as above.
 
 **structures.technical.megachunk.bitshifts ( 6 )**
 
-Size of each megachunk. By default, a bitshift of 6 means that one mega chunk is 64x64 chunks. A bitshift of, for example, 2 makes megachunks 4x4.
-
+Size of each megachunk. By default, a bitshift of 6 means that one mega chunk is 64x64 chunks. A bitshift of, for example, 2 makes megachunks 4x4. Structures use one mega chunk to spawn, so for example, one mega chunk will only try to spawn a village house once. Making this value larger will make structures (exponentially) more sparse, while making it smaller will greatly boost structure spawn-rates. Be careful making structures too common, spigot API has a bug where world generation will never stop.
 
 ***
 
 **structures.stronghold.enabled ( true )**
 
-Default Description
+Enable stronghold spawning. Note that disabling this doesn't stop /locate.
 ***
 
 **structures.monument.enabled ( true )**
 
-Default Description
+Enable monument spawning.
 ***
 
 **structures.monument.spawn-ratio ( 1.0 )**
 
-Default Description
+When a location for monuments is found, this is the chance to spawn a monument. This takes in decimal values, where 0.0 is 0% and 1.0 is 100%. By default, monuments are quite rare already, so keeping this value at 1.0 is mostly acceptable.
 ***
 
 **structures.farmhouse.enabled ( true )**
 
-Default Description
+Enable farmhouse village houses
 ***
 
 **structures.animalfarm.enabled ( true )**
 
-Default Description
+Enable animal farm village houses
 ***
 
 **structures.swamphut.enabled ( true )**
 
-Default Description
+Enable spawning witch huts
 ***
 
 **structures.swamphut.chance-out-of-10000 ( 10 )**
 
-Default Description
+The chance for a swamp hut to spawn in each swamp chunk. 
 ***
 
 **structures.underground-dungeon.enabled ( true )**
 
-Default Description
+Enable underground mossy dungeons. 
 ***
 
 **structures.drowned-dungeon.enabled ( true )**
 
-Default Description
+Enable in-ocean drowned dungeons. (Effectively ruins)
 ***
 
 **structures.shipwreck.enabled ( true )**
 
-Default Description
+Enable shipwreck spawning.
 ***
 
 **structures.mineshaft.enabled ( true )**
 
-Default Description
+Enable mineshaft spawning.
 ***
 
 **structures.mineshaft.chance ( 75 )**
 
-Default Description
+Chance for a mineshaft to spawn every mega chunk, out of 100. Mineshafts slow generation down significantly because of how common they are, along with their complexity to spawn, so I set this to 0 when I'm just testing stuff. Reduce this to reduce the number of mineshafts around.
 ***
 
 **structures.largecave.enabled ( true )**
 
-Default Description
+Enable large caves.
 ***
 
 **structures.largecave.chance ( 75 )**
 
-Default Description
+Chance for a large cave to spawn every mega chunk, out of 100.
 ***
 
 **animals.bee.hive-frequency ( 0.02 )**
 
-Default Description
-***
-
-**animals.pig.min-herd-size ( 3 )**
-
-Default Description
-***
-
-**animals.pig.max-herd-size ( 4 )**
-
-Default Description
-***
-
-**animals.pig.chance ( 2 )**
-
-Default Description
-***
-
-**animals.cow.min-herd-size ( 4 )**
-
-Default Description
-***
-
-**animals.cow.max-herd-size ( 12 )**
-
-Default Description
-***
-
-**animals.cow.chance ( 2 )**
-
-Default Description
-***
-
-**animals.sheep.min-herd-size ( 2 )**
-
-Default Description
-***
-
-**animals.sheep.max-herd-size ( 8 )**
-
-Default Description
-***
-
-**animals.sheep.chance ( 2 )**
-
-Default Description
-***
-
-**animals.chicken.min-herd-size ( 1 )**
-
-Default Description
-***
-
-**animals.chicken.max-herd-size ( 3 )**
-
-Default Description
-***
-
-**animals.chicken.chance ( 2 )**
-
-Default Description
-***
-
-**animals.horse.min-herd-size ( 2 )**
-
-Default Description
-***
-
-**animals.horse.max-herd-size ( 6 )**
-
-Default Description
-***
-
-**animals.horse.chance ( 1 )**
-
-Default Description
-***
-
-**animals.donkey.min-herd-size ( 2 )**
-
-Default Description
-***
-
-**animals.donkey.max-herd-size ( 6 )**
-
-Default Description
-***
-
-**animals.donkey.chance ( 1 )**
-
-Default Description
-***
-
-**animals.rabbit.min-herd-size ( 2 )**
-
-Default Description
-***
-
-**animals.rabbit.max-herd-size ( 3 )**
-
-Default Description
-***
-
-**animals.rabbit.chance ( 1 )**
-
-Default Description
-***
-
-**animals.polarbear.min-herd-size ( 2 )**
-
-Default Description
-***
-
-**animals.polarbear.max-herd-size ( 3 )**
-
-Default Description
-***
-
-**animals.polarbear.chance ( 1 )**
-
-Default Description
-***
-
-**animals.panda.min-herd-size ( 2 )**
-
-Default Description
-***
-
-**animals.panda.max-herd-size ( 3 )**
-
-Default Description
-***
-
-**animals.panda.chance ( 1 )**
-
-Default Description
-***
-
-**ore.coal.chance-per-chunk ( 70 )**
-
-Default Description
-***
-
-**ore.coal.max-vein-size ( 30 )**
-
-Default Description
-***
-
-**ore.coal.max-vein-count ( 50 )**
-
-Default Description
-***
-
-**ore.coal.common-spawn-height ( 128 )**
-
-Default Description
-***
-
-**ore.coal.max-spawn-height ( 131 )**
-
-Default Description
-***
-
-**ore.coal.min-spawn-height ( 5 )**
-
-Default Description
-***
-
-**ore.iron.chance-per-chunk ( 50 )**
-
-Default Description
-***
-
-**ore.iron.max-vein-size ( 10 )**
-
-Default Description
-***
-
-**ore.iron.max-vein-count ( 30 )**
-
-Default Description
-***
-
-**ore.iron.common-spawn-height ( 64 )**
-
-Default Description
-***
-
-**ore.iron.max-spawn-height ( 67 )**
-
-Default Description
-***
-
-**ore.iron.min-spawn-height ( 5 )**
-
-Default Description
-***
-
-**ore.gold.chance-per-chunk ( 40 )**
-
-Default Description
-***
-
-**ore.gold.max-vein-size ( 10 )**
-
-Default Description
-***
-
-**ore.gold.max-vein-count ( 15 )**
-
-Default Description
-***
-
-**ore.gold.common-spawn-height ( 29 )**
-
-Default Description
-***
-
-**ore.gold.max-spawn-height ( 33 )**
-
-Default Description
-***
-
-**ore.gold.min-spawn-height ( 5 )**
-
-Default Description
-***
-
-**ore.diamond.chance-per-chunk ( 40 )**
-
-Default Description
-***
-
-**ore.diamond.max-vein-size ( 7 )**
-
-Default Description
-***
-
-**ore.diamond.max-vein-count ( 5 )**
-
-Default Description
-***
-
-**ore.diamond.common-spawn-height ( 12 )**
-
-Default Description
-***
-
-**ore.diamond.max-spawn-height ( 15 )**
-
-Default Description
-***
-
-**ore.diamond.min-spawn-height ( 5 )**
-
-Default Description
-***
-
-**ore.lapis.chance-per-chunk ( 40 )**
-
-Default Description
-***
-
-**ore.lapis.max-vein-size ( 7 )**
-
-Default Description
-***
-
-**ore.lapis.max-vein-count ( 15 )**
-
-Default Description
-***
-
-**ore.lapis.common-spawn-height ( 23 )**
-
-Default Description
-***
-
-**ore.lapis.max-spawn-height ( 33 )**
-
-Default Description
-***
-
-**ore.lapis.min-spawn-height ( 14 )**
-
-Default Description
-***
-
-**ore.redstone.chance-per-chunk ( 40 )**
-
-Default Description
-***
-
-**ore.redstone.max-vein-size ( 10 )**
-
-Default Description
-***
-
-**ore.redstone.max-vein-count ( 15 )**
-
-Default Description
-***
-
-**ore.redstone.common-spawn-height ( 12 )**
-
-Default Description
-***
-
-**ore.redstone.max-spawn-height ( 15 )**
-
-Default Description
-***
-
-**ore.redstone.min-spawn-height ( 5 )**
-
-Default Description
-***
-
-**ore.gravel.chance-per-chunk ( 70 )**
-
-Default Description
-***
-
-**ore.gravel.max-vein-size ( 33 )**
-
-Default Description
-***
-
-**ore.gravel.max-vein-count ( 8 )**
-
-Default Description
-***
-
-**ore.gravel.common-spawn-height ( 255 )**
-
-Default Description
-***
-
-**ore.gravel.max-spawn-height ( 255 )**
-
-Default Description
-***
-
-**ore.gravel.min-spawn-height ( 5 )**
-
-Default Description
-***
-
-**ore.andesite.chance-per-chunk ( 70 )**
-
-Default Description
-***
-
-**ore.andesite.max-vein-size ( 33 )**
-
-Default Description
-***
-
-**ore.andesite.max-vein-count ( 8 )**
-
-Default Description
-***
-
-**ore.andesite.common-spawn-height ( 80 )**
-
-Default Description
-***
-
-**ore.andesite.max-spawn-height ( 80 )**
-
-Default Description
-***
-
-**ore.andesite.min-spawn-height ( 5 )**
-
-Default Description
-***
-
-**ore.diorite.chance-per-chunk ( 70 )**
-
-Default Description
-***
-
-**ore.diorite.max-vein-size ( 33 )**
-
-Default Description
-***
-
-**ore.diorite.max-vein-count ( 8 )**
-
-Default Description
+Chance for a bee hive to spawn on an oak tree, 3 d.p.  
 ***
 
-**ore.diorite.common-spawn-height ( 80 )**
+**animals.anything.min-herd-size ( 3 )**
 
-Default Description
+Minimum number of animals to spawn per herd
 ***
 
-**ore.diorite.max-spawn-height ( 80 )**
+**animals.anything.max-herd-size ( 4 )**
 
-Default Description
+Maximum number of animals to spawn per herd
 ***
 
-**ore.diorite.min-spawn-height ( 5 )**
+**animals.anything.chance ( 2 )**
 
-Default Description
+Chance for a herd to spawn per chunk, in valid chunks (e.g. cows don't spawn in the sea, polar bears don't spawn in deserts etc), out of 100. What a valid chunk is follows vanilla spawning behaviour.
 ***
 
-**ore.granite.chance-per-chunk ( 70 )**
+**ore.anything.chance-per-chunk ( 70 )**
 
-Default Description
+This chance refers to the chance of this ore spawning per try to spawn 1 vein.
 ***
 
-**ore.granite.max-vein-size ( 33 )**
+**ore.anything.max-vein-size ( 30 )**
 
-Default Description
+Maximum size of one vein
 ***
 
-**ore.granite.max-vein-count ( 8 )**
+**ore.anything.max-vein-count ( 50 )**
 
-Default Description
+Maximum number of times to try to spawn this ore in a chunk
 ***
 
-**ore.granite.common-spawn-height ( 80 )**
+**ore.anything.common-spawn-height ( 128 )**
 
 Default Description
 ***
 
-**ore.granite.max-spawn-height ( 80 )**
+**ore.anything.max-spawn-height ( 131 )**
 
-Default Description
+This ore can spawn up to this height, but it is rarer if it's above common-spawn-height
 ***
 
-**ore.granite.min-spawn-height ( 5 )**
+**ore.anything.min-spawn-height ( 5 )**
 
-Default Description
+Refers to the minimum Y at which this ore can spawn
 ***
