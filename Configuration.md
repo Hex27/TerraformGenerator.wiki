@@ -162,6 +162,14 @@ Enable underground mossy dungeons.
 Enable in-ocean drowned dungeons. (Effectively ruins)
 ***
 
+**structures.drowned-dungeon.min-chunk-y ( 52 )**
+Drowned dungeons will spawn at this height and below. 
+***
+
+**structures.drowned-dungeon.chance-out-of-1000 (200)**
+Chance for a drowned dungeon to spawn if the location is valid, out of 1000.
+
+***
 **structures.shipwreck.enabled ( true )**
 
 Enable shipwreck spawning.
