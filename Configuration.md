@@ -23,97 +23,99 @@ Any ocean with an ocean floor at 35 or below will be considered a deep sea biome
 
 **biome.temperature-frequency ( 0.001f )**
 
-Default Description
+The frequency for biome temperature. Normally edited together with moisture frequency. A higher frequency means more, but smaller, hot biomes.
 ***
 
 **biome.moisture-frequency ( 0.001f )**
 
-Default Description
+The frequency for biome moisture. Normally edited together with temperature frequency. A higher frequency means more, but smaller, wet biomes.
 ***
 
 **biome.dithering ( 0.1d )**
 
-Default Description
+Between biome borders, there is a slight dithering effect where biomes "blend" into one another. A higher value for this increases the size of this blend zone, while a smaller value reduces the size.
 ***
 
 **biome.min-mountain-height ( 85 )**
 
-Default Description
+Any land generated at this height and above will be treated as a mountain. Subject to a random dither of 0 to 5. So this height plus 5 will be where it is 100% mountains, while at this height alone it would be a mix of mountain and flat biomes.
 ***
 
 **biome.desert-mountains.place-yellow-concrete ( true )**
 
-Default Description
+If this is true, desert mountains biome will use yellow concrete for a small percentage of shallow underground rock
 ***
 
 **biome.desert-mountains.place-yellow-concrete-powder ( true )**
 
-Default Description
+If this is true, desert mountains biome will use yellow concrete powder for their surface sand for texturing purposes.
 ***
 
 **biome.river.clay.chance-out-of-thousand ( 20 )**
 
-Default Description
+The chance for clay to spawn in rivers, out of 1000.
 ***
 
 **biome.swamp.clay.chance-out-of-thousand ( 20 )**
 
-Default Description
+The chance for clay to spawn in swamps, out of 1000.
 ***
 
 **biome.lukewarm-ocean.coral.minheight ( 42 )**
 
-Default Description
+The minimum Y for corals to spawn. Refers to the seabed's Y. Setting this to Y>sealevel effectively disables corals.
 ***
 
 **biome.lukewarm-ocean.coral.maxheight ( 52 )**
 
-Default Description
+The maximum Y for corals to spawn. Refers to the seabed's Y. Remember to make this higher than the above setting
 ***
 
 **misc.smooth-design ( false )**
 
-Default Description
+Unused config option removed in recent versions of TerraformGenerator
 ***
 
 **misc.custom-small-trees-from-saplings.enabled ( false )**
 
-Default Description
+If this is enabled, growing trees from vanilla saplings will grow into TerraformGenerator small trees. 
 ***
 
 **misc.custom-small-trees-from-saplings.big-jungle-tree ( true )**
 
-Default Description
+Requires the above to be true. If this is true, spawning a big jungle tree will spawn a TerraformGenerator large jungle tree.
 ***
 
 **dev-stuff.experimental-structure-placement ( false )**
 
-Default Description
+Experimental structure placement technique that may or may not be faster. You need a lighting-update plugin to use this feature, if not structures will generate without updated light values.
 ***
 
 **dev-stuff.debug-mode ( false )**
 
-Default Description
+Verbose printing in console. Generally, nobody should have this on but me.
 ***
 
 **dev-stuff.attempt-fixing-premature-generations ( true )**
 
-Default Description
+By right, this won't do anything anymore, as newer versions of TerraformGenerator fix the underlying problem. Good to keep on in case of some kind of weird edge case.
 ***
 
 **caves.allow-flooded-caves ( true )**
 
-Default Description
+Unused. Flooded caves are always off now as they weren't well integrated into oceans.
 ***
 
 **caves.allow-flooded-ravines ( true )**
 
-Default Description
+Unused. Same as above.
 ***
 
 **structures.technical.megachunk.bitshifts ( 6 )**
 
-Default Description
+Size of each megachunk. By default, a bitshift of 6 means that one mega chunk is 64x64 chunks. A bitshift of, for example, 2 makes megachunks 4x4.
+
+
 ***
 
 **structures.stronghold.enabled ( true )**
