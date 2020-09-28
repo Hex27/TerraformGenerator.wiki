@@ -14,7 +14,7 @@ This is the official wiki for the [TerraformGenerator](https://www.spigotmc.org/
 TerraformGenerator is a world generator plugin that aims to provide an enhanced vanilla feel. As of now, it is in an Alpha stage, meaning some core features are not implemented yet (a list of known issues and to-dos is at the bottom). However, the world should be playable to an extent, though I will not recommend putting it on any production environment that has strict requirements. 
 
 ### Disclaimer
-As of now, I am in mandatory National service, and support will be bottle-necked. If you find any bugs, feel free to report it either on the **Issues** section here on github or on **Discord**. Any form of feedback or criticism would be appreciated.
+As of now, I am in mandatory National service, and support will be bottlenecked. If you find any bugs, feel free to report it either on the **Issues** section here on github or on **Discord**. Any form of feedback or criticism would be appreciated.
 
 If you like the plugin, please consider supporting me by donating on [Paypal](https://paypal.me/leonardrfong) If you want to receive support, go ahead and join our [Discord.](https://discord.gg/yW7JcqM)
 
