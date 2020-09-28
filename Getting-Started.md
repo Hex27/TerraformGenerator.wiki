@@ -27,7 +27,6 @@ worlds:
         generator: TerraformGenerator
 ```
 5. Delete the old world folder (if present), and start the server
-6. Use the command ``/mv create genworld" from Multiverse
-normal -g TerraformGenerator``
+6. Using Multiverse as an example: Use the command ``/mv create worldName normal -g TerraformGenerator``
 
 *Other World Manager plugins should work too, but Multiverse is the only one I tried it with.*
