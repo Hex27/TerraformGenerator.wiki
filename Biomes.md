@@ -35,10 +35,15 @@ Spawns near Jungles. Pandas can spawn here.
 ## Forest
 
 ![](http://imgur.com/VpUNjoJ.png)
+![](https://imgur.com/Yo9oJXh.png)
+
 Spawns small and large fractal oak trees, and spawns grass paths and shrubbery. 
 
 ## Ice Spikes
-![](https://imgur.com/Yo9oJXh.png)
+
+![](https://imgur.com/CIwb3Ny.png)
+
+Icy spikes spawn here, along with Animal Farm village houses.
 
 ## Plains
 
