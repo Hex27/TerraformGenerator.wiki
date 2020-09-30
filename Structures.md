@@ -80,10 +80,72 @@ This room spawns with tnt pressure plates, with a trapped chest at the center. S
 
 # Monuments
 
+![](https://i.imgur.com/WxboQVt.png)
+
+Spawns Guardians and 3 Elder Guardians. Has randomised rooms, where some rooms have second levels. Second levels aren't connected together. The exterior will spawn large lamps and some wall designs. I'm not fully satisfied with the Monument. It may change a long time later. Monuments can spawn in 3 different aesthetic themes. It mainly affects the exterior (Less light, more light, more dark prismarine etc)
+
+## Coral/Sponge room
+
+![](https://i.imgur.com/3ROpuxB.png)
+
+Corals and Sponges can spawn in this room. Generally is carved into the second level.
+
+## Treasure Room
+
+![](https://i.imgur.com/rxrNuF4.png)
+
+Spawns 5 gold blocks in a central orb. An Elder Guardian will spawn here.
+
+## Elder Chamber
+
+![](https://i.imgur.com/FCos3zu.png)
+
+A room that holds an elder guardian. Generally is carved into the second level. 
+
+## Pillar Room
+
+Just a room with a pillar in it.
+
+## Dolphin Cage
+
+Generally is carved into the second level. Spawns a prismarine cage with dolphins trapped inside. 
+
+## Lamps
+
+There are 3 variants of lamps that spawn with Monuments, each depending on the theme of the Monument that spawns.
+
 # Witch Huts
+
+Small structure that spawns in Swamps and Mudflats. Spawns a witch and a black cat. 
 
 # Shipwrecks
 
-# Small Dungeons
+Spawns anywhere in any oceans. As of now, they don't spawn with treasure maps, because buried treasure isn't a structure right now.
+
+# Small Dungeons 
+
+## Underground Dungeon
+
+![](https://imgur.com/rba0V42.png)
+
+Can spawn anywhere. Your standard skeleton/spider/zombie dungeon. Spawns mossy cobblestone and fences. Commonly exposed in large caves.
+
+## Drowned Dungeon
+
+![](https://imgur.com/xGvZ120.png)
+
+Has a chance to spawn when the ground level is below the config value. Spawns small spires and one drowned spawner, along with some magma, kelp and sea grass.
 
 # Village Houses
+
+The original plan was to replace villages as a whole with Village Houses, but due to popular demand, they will likely co-exist in future. 
+
+## Farmhouse
+
+![](https://imgur.com/uNgGO1g.png)
+
+Spawns a schematic house with some randomisations (cobblestone randomised with mossy cobblestone, different wood variants, chests in different areas etc). Around the house, some farmlands are spawned, with paths and campfire lamps. Spawns 2 villagers and a cat. The house will always spawn a log base to elevate it from the ground.
+
+## Animal Farm
+
+Spawns a schematic house that is surrounded by animal pens. The animal pens are notorious for spawning in stupid locations, so please do report any weirdness if you find it. 
