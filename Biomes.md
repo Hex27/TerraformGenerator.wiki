@@ -32,6 +32,10 @@ Refers to any land that isn't considered a mountain.
 
 Spawns near Jungles. Pandas can spawn here.
 
+## Jungle
+
+Dense shrubbery and trees. 
+
 ## Forest
 
 ![](http://imgur.com/VpUNjoJ.png)
