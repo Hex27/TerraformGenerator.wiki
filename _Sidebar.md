@@ -13,6 +13,4 @@
 
 * **[Biomes](https://github.com/Hex27/TerraformGenerator/wiki/Biomes)**
 
-* **[Trees](https://github.com/Hex27/TerraformGenerator/wiki/Trees)**
-
 * **[Structures](https://github.com/Hex27/TerraformGenerator/wiki/Structures)**
