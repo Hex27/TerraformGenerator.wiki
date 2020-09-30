@@ -4,7 +4,7 @@ Will always spawn where land connects with sea.
 
 ## Mudflats
 
-Spawns near Swamps. Consists of podzol and dirt.
+Spawns near Swamps. Consists of podzol and dirt. Witch huts can spawn here
 
 ## Rocky Beach
 
@@ -96,17 +96,46 @@ Bare, snowy mountains. Likely subject to change as it is way too plain.
 
 Anything with ground below the config's sea level is considered a sea.
 
-## Cold Ocean
-## Black Ocean
 ## Frozen Ocean
+
+Oceans that spawn with a sheet of ice over them. Currently quite plain, subject to change.
+
+## Cold Ocean
+
+Just an ocean with lesser plant life. Also quite plain, subject to change.
+
+## Black Ocean
+
+![](https://imgur.com/sFu6fnT.png)
+
+Stone spikes with some iron and obsidian spawn in these oceans. Meant to be a rare biome.
+
 ## Lukewarm Ocean
+
+Corals can spawn here
+
 ## Ocean
+
+Standard-issue ocean with teeming plant life.
+
 ## Swamp
+
+![](https://imgur.com/s2aQaAJ.png)
+
+Dark biome with wide swamp trees. Witch huts can spawn here. Spawns a configurable amount of clay.
+
 ## Warm Ocean
+
+An ocean that spawns in hot areas like near deserts.
 
 # Uncategorised
 
-Extra stuff
+Extra biomes that don't quite fit anywhere
 
 ## River
+
+Similar spawning mechanics compared to Oceans. Also spawns a configurable amount of clay.
+
 ## Frozen River
+
+Similar spawning mechanics compared to Frozen Oceans. Also spawns a configurable amount of clay.
