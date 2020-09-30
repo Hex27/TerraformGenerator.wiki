@@ -36,6 +36,12 @@ Spawns near Jungles. Pandas can spawn here.
 
 Dense shrubbery and trees. 
 
+## Dark Forest
+
+![](http://imgur.com/UMiJtC6.png)
+
+Dark and dense forest. Large roots crawl across the forest floor and large mushrooms spawn here. 
+
 ## Forest
 
 ![](http://imgur.com/VpUNjoJ.png)
