@@ -15,6 +15,7 @@
 * SNOWY_WASTELAND - WAS
 * BAMBOO_FOREST - BAM
 * FROZEN_OCEAN - FRO
+* BLACK_OCEAN - BLK
 * COLD_OCEAN - COL
 * OCEAN - OCE
 * SWAMP - SWP
@@ -27,4 +28,4 @@
 **Oceanic Distribution**
 
 *Mountains follow this in general (e.g. snowy mountains corresponds to frozen sea etc)*
-![](https://imgur.com/WQ7T5q0.png)
+![](https://imgur.com/0S7gIZQ.png)
