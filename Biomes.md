@@ -12,9 +12,13 @@ Spawns between sandy beaches and snowy beaches
 
 ## Sandy Beach
 
+![](https://imgur.com/wj3mn5M.png)
+
 Standard sand beach. Spawns coconut trees
 
 ## Snowy Beach
+
+![](https://imgur.com/HPfoOkC.png)
 
 Rocky beach but with snow.
 
@@ -23,16 +27,22 @@ Rocky beach but with snow.
 Refers to any land that isn't considered a mountain.
 
 ## Badlands
+
 ![](https://imgur.com/eEp3Llr.png)
 
 ## Desert
+
 ![](https://imgur.com/eEp3Llr.png)
 
 ## Bamboo Forest
 
+![](https://imgur.com/PAeM9eH.png)
+
 Spawns near Jungles. Pandas can spawn here.
 
 ## Jungle
+
+![](https://imgur.com/ihYVeBA.png)
 
 Dense shrubbery and trees. 
 
@@ -68,6 +78,7 @@ Standard grassy plains. Decorated with small trees and flowers.
 Tall grass on most tiles. Acacia trees spawn here, along with very large Baobab trees
 
 ## Snowy Taiga
+![](https://imgur.com/HPfoOkC.png)
 
 Looks like a regular Taiga, but snowy.
 
