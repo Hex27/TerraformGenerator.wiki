@@ -22,9 +22,13 @@ Spawned by carving a cave, decorating the sides with cobblestone and mossy cobbl
 
 ## Smelting Room
 
+![](https://imgur.com/x9aLCiE.png)
+
 A small room with furnaces and sometimes lamps and chests.
 
 ## Shaft Room
+
+![](https://imgur.com/5rwXWcg.png)
 
 The room that connects upper and lower levels of Mineshafts. Sometimes, an ore lift will spawn inside it with random ores.
 
@@ -143,6 +147,8 @@ The original plan was to replace villages as a whole with Village Houses, but du
 ## Farmhouse
 
 ![](https://imgur.com/uNgGO1g.png)
+![](https://imgur.com/Wo4m3yd.png)
+![](https://imgur.com/D03ELK2.png)
 
 Spawns a schematic house with some randomisations (cobblestone randomised with mossy cobblestone, different wood variants, chests in different areas etc). Around the house, some farmlands are spawned, with paths and campfire lamps. Spawns 2 villagers and a cat. The house will always spawn a log base to elevate it from the ground.
 
