@@ -8,6 +8,7 @@
 
 * **[Biome Distribution](https://github.com/Hex27/TerraformGenerator/wiki/Biome-Distribution)**
 
+* **[FAQ](https://github.com/Hex27/TerraformGenerator/wiki/FAQ)**
 
 # Documentation
 
