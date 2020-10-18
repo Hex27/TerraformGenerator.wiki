@@ -2,13 +2,13 @@
 
 * **[Home](https://github.com/Hex27/TerraformGenerator/wiki)**
 
+* **[FAQ](https://github.com/Hex27/TerraformGenerator/wiki/FAQ)**
+
 * **[Getting Started](https://github.com/Hex27/TerraformGenerator/wiki/Getting-Started)**
 
 * **[Configuration](https://github.com/Hex27/TerraformGenerator/wiki/Configuration)**
 
 * **[Biome Distribution](https://github.com/Hex27/TerraformGenerator/wiki/Biome-Distribution)**
-
-* **[FAQ](https://github.com/Hex27/TerraformGenerator/wiki/FAQ)**
 
 # Documentation
 
