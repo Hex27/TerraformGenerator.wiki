@@ -112,9 +112,13 @@ Desert mountains will spawn yellow concrete powder and concrete by default. Conf
 
 ## Rocky Mountains
 
+![](https://imgur.com/mWzi6CM.png)
+
 Most common mountain type. Exposes some stone, along with grass and dirt.
 
 ## Snowy Mountains
+
+![](https://imgur.com/QvI0PJt.png)
 
 Bare, snowy mountains. Likely subject to change as it is way too plain.
 
