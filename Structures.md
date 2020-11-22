@@ -62,17 +62,25 @@ The uppermost level in the Pyramid. Contains most of the loot, with minimal dang
 
 ### Elder Guardian Chamber
 
+![](https://imgur.com/FFJ1BeN.png)
+
 This is where the elder guardian resides. There are 4 gold blocks in total in the statues in this room.
 
 ### Enchantment Antechamber
+
+![](https://imgur.com/qjoEDcJ.png)
 
 This room contains an enchantment table along with some decorations
 
 ### Generic Antechamber
 
+![](https://imgur.com/RlAI8qA.png)
+
 Contains various materials and blocks. Spawns logs, dead corals, pots and sometimes mob heads. Sometimes also includes contents for a buried treasure chest
 
 ### War Antechamber
+
+![](https://imgur.com/FtpM17J.png)
 
 A room with various generated banners along with a single pillar with a precious block in it.
 
