@@ -58,7 +58,31 @@ The dungeon level leads to the labyrinth level, which mainly consists of narrow 
 
 ## Treasure Level
 
-To be filled in.
+The uppermost level in the Pyramid. Contains most of the loot, with minimal dangers.
+
+### Elder Guardian Chamber
+
+This is where the elder guardian resides. There are 4 gold blocks in total in the statues in this room.
+
+### Enchantment Antechamber
+
+This room contains an enchantment table along with some decorations
+
+### Generic Antechamber
+
+Contains various materials and blocks. Spawns logs, dead corals, pots and sometimes mob heads. Sometimes also includes contents for a buried treasure chest
+
+### War Antechamber
+
+A room with various generated banners along with a single pillar with a precious block in it.
+
+### Terracotta Room
+
+A room that has a glazed terracotta floor and terracotta walls. May be removed in future.
+
+### Treasure Room
+
+Just a room that spawns chests with the desert pyramid loot table.
 
 # Mineshafts
 
