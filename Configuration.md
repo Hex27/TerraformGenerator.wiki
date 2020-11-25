@@ -21,12 +21,12 @@ any air at this value and below will be filled with water. This value is also us
 Any ocean with an ocean floor at 35 or below will be considered a deep sea biome. This is important for spawning Monuments. 
 ***
 
-**biome.temperature-frequency ( 0.001 )**
+**biome.temperature-frequency ( 0.0007 )**
 
 The frequency for biome temperature. Normally edited together with moisture frequency. A higher frequency means more, but smaller, hot biomes.
 ***
 
-**biome.moisture-frequency ( 0.001 )**
+**biome.moisture-frequency ( 0.0007 )**
 
 The frequency for biome moisture. Normally edited together with temperature frequency. A higher frequency means more, but smaller, wet biomes.
 ***
@@ -84,6 +84,11 @@ If this is enabled, growing trees from vanilla saplings will grow into Terraform
 **misc.custom-small-trees-from-saplings.big-jungle-tree ( true )**
 
 Requires the above to be true. If this is true, spawning a big jungle tree will spawn a TerraformGenerator large jungle tree.
+***
+
+**misc.trees.only-use-logs-no-wood( false)**
+
+All trees will no longer generate with wood, and will instead generate with logs.
 ***
 
 **dev-stuff.experimental-structure-placement ( false )**
@@ -183,6 +188,31 @@ Enable mineshaft spawning.
 **structures.mineshaft.chance ( 75 )**
 
 Chance for a mineshaft to spawn every mega chunk, out of 100. Mineshafts slow generation down significantly because of how common they are, along with their complexity to spawn, so I set this to 0 when I'm just testing stuff. Reduce this to reduce the number of mineshafts around.
+***
+
+**structures.mineshaft.min-y ( 15 )**
+
+The minimum height where a mineshaft can spawn. Don't make this value too low, as we don't want Mineshafts to carve past bedrock.
+***
+
+**structures.mineshaft.max-y ( 30 )**
+
+The maximum height at which a mineshaft can spawn. Don't make this value too high, if not mineshafts will begin to poke out of the ground. If mineshafts are already poking out of the ground, make this value lower, but not lower than structures.mineshaft.min-y.
+***
+
+**structures.pyramid.enabled ( true )**
+
+Enable pyramidspawning.
+***
+
+**structures.pyramid.spawn-ratio( 1.0 )**
+
+Chance for a pyramid to spawn every mega chunk, with 0.0 being 0% and 1.0 being 100%. This value can take decimals.
+***
+
+**structures.pyramid.spawn-elder-guardian( true )**
+
+Whether or not pyramids should have elder guardians at their core to prevent players from just breaking blocks.
 ***
 
 **structures.largecave.enabled ( true )**
