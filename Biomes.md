@@ -43,6 +43,7 @@ Spawns near Jungles. Pandas can spawn here.
 ## Jungle
 
 ![](https://imgur.com/ihYVeBA.png)
+![](https://imgur.com/S9BB5bn.png)
 
 Dense shrubbery and trees. 
 
