@@ -120,6 +120,8 @@ An open room with a lot of webbing and one cave spider spawner.
 
 # Strongholds
 
+![](https://imgur.com/j2zfxqf.png)
+
 One of the first structures made in the plugin. May be slightly rusty compared to the others.
 
 ## Silverfish Den
@@ -148,9 +150,9 @@ The main portal room. Generally the look of it is standard, though the width and
 
 ## Prison
 
-![](https://imgur.com/8EOynjp.png)
+![](https://imgur.com/8h9tLKA.png)
 
-A prison room with skulls and iron doors. 
+A prison room that spawns chests and some skeletons. Consists of 2 levels, and only spawns in rooms that are sufficiently wide and tall.
 
 ## Supply Room
 
