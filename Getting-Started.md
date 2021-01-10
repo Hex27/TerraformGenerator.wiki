@@ -10,7 +10,7 @@ To do that, stop your server and upload both jar files to your server's `plugins
 ## Step two: Create the world
 You can choose between two methods on how to generate the world with TerraformGenerator
 
-## Method One
+### Method One
 
 1. Turn off the server if it is running
 2. Open the `bukkit.yml` and add the following to it and save the file afterwards:
@@ -22,7 +22,7 @@ worlds:
 3. If present delete the folder of the world that you want TerraformGenerator to create.
 4. Start your Server again.
 
-## Method two
+### Method two
 This method requires the usage of a World Management plugin.  
 In this example are we using Multiverse-Core. TerraformGenerator *should* work with any other World Manager, but we won't guarantee it!
 
