@@ -1,3 +1,6 @@
+[TerraformGenerator]: https://www.spigotmc.org/resources/75132/
+[Drycell]: https://www.spigotmc.org/resources/73386/
+
 # Installation
 
 ## Step one: Install TerraformGenerator
