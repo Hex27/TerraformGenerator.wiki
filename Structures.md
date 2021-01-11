@@ -204,7 +204,7 @@ There are 3 variants of lamps that spawn with Monuments, each depending on the t
 
 # Witch Huts
 
-Small structure that spawns in Swamps and Mudflats. Spawns a witch and a black cat. 
+Small structure that spawns in Swamps and Mudflats. Spawns a witch and a cat. 
 
 # Shipwrecks
 
