@@ -1,5 +1,5 @@
 <a href= "https://www.spigotmc.org/resources/terraformgenerator-alpha.75132/" target="__blank">
-<img alt="TerraformGenerator's Spigot Page" src="https://proxy.spigotmc.org/35ece791407c0d7d636a3796b2ffcab6be359547?url=https%3A%2F%2Fimgur.com%2FR84KoN2.png">
+<img alt="TerraformGenerator's Spigot Page" src="https://imgur.com/R84KoN2.png">
 </a>
 
 ***
