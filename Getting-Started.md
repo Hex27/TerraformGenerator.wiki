@@ -13,12 +13,14 @@ You can choose between two methods on how to generate the world with TerraformGe
 ### Method One
 
 1. Turn off the server if it is running
-2. Open the `bukkit.yml` and add the following to it and save the file afterwards:
-```yaml
-worlds:
-    world: # Replace this with the World name you want to use.
-        generator: TerraformGenerator
-```
+2. Open the `bukkit.yml` and add the following info to it.  
+   ```yaml
+   # By default does this section not exist within the bukkit.yml
+   # and you have to add it yourself.
+   worlds:
+       world: # Replace this with the World name you want to use.
+           generator: TerraformGenerator
+   ```
 3. If present delete the folder of the world that you want TerraformGenerator to create.
 4. Start your Server again.
 
