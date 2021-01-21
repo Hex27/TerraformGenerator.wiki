@@ -28,11 +28,11 @@ Refers to any land that isn't considered a mountain.
 
 ## Badlands
 
-![](https://imgur.com/eEp3Llr.png)
+![](https://imgur.com/XVrIfE7.png)
 
 ## Desert
 
-![](https://imgur.com/eEp3Llr.png)
+![](https://imgur.com/r5e2z84.png)
 
 ## Bamboo Forest
 
@@ -57,6 +57,7 @@ Dark and dense forest. Large roots crawl across the forest floor and large mushr
 
 ![](http://imgur.com/VpUNjoJ.png)
 ![](https://imgur.com/Yo9oJXh.png)
+![](https://imgur.com/8sylfu5.png)
 
 Spawns small and large fractal oak trees, and spawns grass paths and shrubbery. 
 
@@ -151,7 +152,7 @@ Standard-issue ocean with teeming plant life.
 
 ## Swamp
 
-![](https://imgur.com/s2aQaAJ.png)
+![](https://imgur.com/tqiuYXs.png)
 
 Dark biome with wide swamp trees. Witch huts can spawn here. Spawns a configurable amount of clay.
 
@@ -162,6 +163,12 @@ An ocean that spawns in hot areas like near deserts.
 # Uncategorised
 
 Extra biomes that don't quite fit anywhere
+
+## Badlands River
+
+![](https://imgur.com/3aIQVQa.png)
+
+Used for Terracotta formations next to badland areas.
 
 ## River
 
