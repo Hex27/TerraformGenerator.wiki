@@ -45,3 +45,7 @@ The error message above might vary depending on the software you use. Spigot mig
 ### Server crashes
 
 If the errors result in players being kicked out because the server is shutting down, or you get an internal error of some sort, you have probably encountered a bug. You can get support and report bugs in discord.
+
+**A note on CraftBukkit**  
+Using TerraformGenerator on a Server running CraftBukkit may not work and could crash the server.  
+We recommend you use [Paper](https://papermc.io) as it improves performance compared to CraftBukkit and Spigot.
