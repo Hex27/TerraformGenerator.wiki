@@ -29,6 +29,7 @@ Refers to any land that isn't considered a mountain.
 ## Badlands
 
 ![](https://imgur.com/XVrIfE7.png)
+![](https://i.imgur.com/Y3QQcTt.jpg)
 
 ## Desert
 
@@ -72,6 +73,12 @@ Icy spikes spawn here, along with Animal Farm village houses.
 ![](https://imgur.com/YQs3w1h.png)
 
 Standard grassy plains. Decorated with small trees and flowers.
+
+## Eroded Plains
+
+![](https://i.imgur.com/cpUyduD.jpg)
+
+Plains with large stone decorations protruding from the ground.
 
 ## Savanna
 
