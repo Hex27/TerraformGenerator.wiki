@@ -5,6 +5,7 @@
 * BADLANDS - BAD
 * DESERT - DES
 * SAVANNA - SAV
+* ERODED_PLAINS - EPL
 * PLAINS - PLN
 * FORES - FOR
 * DARK_FOREST - DAR
@@ -23,7 +24,7 @@
 * WARM_OCEAN - WAR
 
 **Flat terrain Distribution**
-![](https://imgur.com/PDNolW8.png)
+![](https://imgur.com/OfmpVYN.png)
 
 **Oceanic Distribution**
 
