@@ -36,7 +36,7 @@ To create a world with TerraformGenerator, execute `/mvcreate <world> normal -g 
 
 **Note:**  
 There is a rare chance that the world might not get loaded with TerraformGenerator as the World Generator set. In those cases could newly loaded chunks break the look of the world by being normal vanilla chunks.  
-If this is the case for you, but you still want to use TerraformGenerator with a World Management plugin, follow the second step in the [first method](#method-one) to guarantee the world to be loaded with TerraformGenerator.
+If this is the case for you, but you still want to use TerraformGenerator with a World Management plugin, add the world to the `bukkit.yml` as described in the [first method](#method-one).
 
 ## Step three: Pre-generate the world (Optional)
 It's recommended but not necessary to pre-generate your world using a plugin.  
