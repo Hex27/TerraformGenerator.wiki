@@ -83,6 +83,36 @@ The minimum Y for corals to spawn. Refers to the seabed's Y. Setting this to Y>s
 The maximum Y for corals to spawn. Refers to the seabed's Y. Remember to make this higher than the above setting
 ***
 
+**biome.dark-forest.spawn-heads (true )**
+
+Spawn player heads in dark forests
+***
+
+**biome.badlands.plateaus.height ( 15 )**
+
+Used for badland plateau generation. Refer to https://github.com/Hex27/TerraformGenerator/blob/master/common/src/main/java/org/terraform/biome/flat/BadlandsHandler.java
+***
+
+**biome.badlands.plateaus.sand-radius ( 7 )**
+
+Used for badland plateau generation. Refer to https://github.com/Hex27/TerraformGenerator/blob/master/common/src/main/java/org/terraform/biome/flat/BadlandsHandler.java
+***
+
+**biome.badlands.plateaus.threshold ( 0.23 )**
+
+Used for badland plateau generation. Refer to https://github.com/Hex27/TerraformGenerator/blob/master/common/src/main/java/org/terraform/biome/flat/BadlandsHandler.java
+***
+
+**biome.badlands.plateaus.frequency ( 0.01 )**
+
+Used for badland plateau generation. Refer to https://github.com/Hex27/TerraformGenerator/blob/master/common/src/main/java/org/terraform/biome/flat/BadlandsHandler.java
+***
+
+**biome.badlands.plateaus.commonness ( 0.18 )**
+
+Used for badland plateau generation. Refer to https://github.com/Hex27/TerraformGenerator/blob/master/common/src/main/java/org/terraform/biome/flat/BadlandsHandler.java
+***
+
 **trees.anything.enabled ( true )**
 
 Make false to disable the specified tree.
@@ -101,6 +131,11 @@ Requires the above to be true. If this is true, spawning a big jungle tree will 
 **misc.trees.only-use-logs-no-wood ( false )**
 
 All trees will no longer generate with wood, and will instead generate with logs.
+***
+
+**misc.use-slabs-to-smooth-terrain ( true )**
+
+Use slabs to make terrain gradients smoother. Currently done on Eroded Plains only.
 ***
 
 **dev-stuff.experimental-structure-placement ( false )**
@@ -176,6 +211,16 @@ Enable farmhouse village houses
 **structures.animalfarm.enabled ( true )**
 
 Enable animal farm village houses
+***
+
+**structures.plainsvillage.enabled ( true )**
+
+Enable villages to spawn
+***
+
+**structures.village.chunk-exclusion-zone ( 4 )**
+
+This is the chunk radius around a village where large decorations like trees and rocks don't spawn. This gives space to the village and prevents trees from overlapping houses.
 ***
 
 **structures.swamphut.enabled ( true )**
