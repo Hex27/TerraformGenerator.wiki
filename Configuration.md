@@ -48,6 +48,16 @@ Changes the moisture frequency noisemap for biomes. Larger value for smaller bio
 Between biome borders, there is a slight dithering effect where biomes "blend" into one another. A higher value for this increases the size of this blend zone, while a smaller value reduces the size.
 ***
 
+**biome.clay-deposit-radius (3f)**
+
+Decides the size of clay deposits in various biomes
+***
+
+**biome.clay-deposit-chance-out-of-thousand (3)**
+
+Decides the chance to spawn one clay deposit in a biome. This chance is rolled 256 times per chunk.
+***
+
 **biome.min-mountain-height ( 85 )**
 
 Any land generated at this height and above will be treated as a mountain. Subject to a random dither of 0 to 5. So this height plus 5 will be where it is 100% mountains, while at this height alone it would be a mix of mountain and flat biomes.
@@ -113,6 +123,11 @@ Used for badland plateau generation. Refer to https://github.com/Hex27/Terraform
 Used for badland plateau generation. Refer to https://github.com/Hex27/TerraformGenerator/blob/master/common/src/main/java/org/terraform/biome/flat/BadlandsHandler.java
 ***
 
+**biome.jungle.statue-chance-out-of-1000 (4)**
+
+Chance to spawn a jungle statue, rolled per chunk
+***
+
 **trees.anything.enabled ( true )**
 
 Make false to disable the specified tree.
@@ -176,6 +191,21 @@ Self explanatory. May not include some misc structures like desert wells
 **structures.stronghold.enabled ( true )**
 
 Enable stronghold spawning. Note that disabling this doesn't stop /locate.
+***
+
+**structures.stronghold.failsafe-y( 7 )**
+
+If the stronghold's Y is detected to be above the ground, force strongholds to spawn at this height instead
+***
+
+**structures.stronghold.min-y ( 10 )**
+
+Minimum Y where a stronghold will spawn. Overridden by structures.stronghold.failsafe-y if the stronghold is detected to be above the surface.
+***
+
+**structures.stronghold.max-y ( 25 )**
+
+Maximum Y where a stronghold will spawn
 ***
 
 **structures.monument.enabled ( true )**
