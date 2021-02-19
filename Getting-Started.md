@@ -21,7 +21,7 @@ You can choose between two methods on how to generate the world with TerraformGe
    # By default does this section not exist within the bukkit.yml
    # and you have to add it yourself.
    worlds:
-       world: # Replace this with the World name you want to use.
+       <world_name>: # Replace <world_name> with the world name you want to use.
            generator: TerraformGenerator
    ```
 3. If present delete the folder of the world that you want TerraformGenerator to create.
