@@ -1,10 +1,9 @@
 [TerraformGenerator]: https://www.spigotmc.org/resources/75132/
-[Drycell]: https://www.spigotmc.org/resources/73386/
 
 # Installation
 
 ## Step one: Install TerraformGenerator
-Make sure that you have installed the latest version of [TerraformGenerator] and [Drycell].  
+Make sure that you have installed the latest version of [TerraformGenerator].  
 To do that, stop your server and upload both jar files to your server's `plugins` directory. Afterwards can you start your server again.
 
 Please note that some server types like CraftBukkit may not work with TerraformGenerator and can result in a crash of your server.  
