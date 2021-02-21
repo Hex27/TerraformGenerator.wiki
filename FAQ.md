@@ -4,8 +4,8 @@ Q: I installed TerraformGenerator, why isn't it working?
    
 A: Here are 2 common reasons why:
 
-* You didn't install [Drycell](https://www.spigotmc.org/resources/drycell.73386/), Drycell is needed for TerraformGenerator to work.
-* You didn't follow methods [1](https://github.com/Hex27/TerraformGenerator/wiki/Getting-Started#method-one) or [2](https://github.com/Hex27/TerraformGenerator/wiki/Getting-Started#method-two). These methods are needed in order for TerraformGenerator to generate the world.
+* You didn't install [Drycell](https://www.spigotmc.org/resources/drycell.73386/), Drycell is needed for TerraformGenerator (Versions before 3.2.0) to work.
+* You didn't follow methods [[1|Getting Started#method-one]] or [[2|Getting Started#method-two]]. These methods are needed in order for TerraformGenerator to generate the world.
 
 If you did both of the fixes suggested above, you should find the startup log of TerraformGenerator, and the reason why it's disabled/not working should be there. You can always join our [discord server](https://discord.gg/yW7JcqM) for further support
 
