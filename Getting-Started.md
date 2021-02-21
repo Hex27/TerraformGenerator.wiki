@@ -4,10 +4,10 @@
 
 ## Step one: Install TerraformGenerator
 Make sure that you have installed the latest version of [TerraformGenerator].  
-To do that, stop your server and upload both jar files to your server's `plugins` directory. Afterwards can you start your server again.
+To do that, stop your server and upload the jar file to the `plugins` directory of your server. Afterwards, can you start your server again.
 
 Please note that some server types like CraftBukkit may not work with TerraformGenerator and can result in a crash of your server.  
-To prevent this do we recommend to either use Spigot or PaperMC (Later one is more recommended).
+To prevent this do we recommend the usage of either Spigot or PaperMC (The later one is more recommended).
 
 ## Step two: Create the world
 You can choose between two methods on how to generate the world with TerraformGenerator
@@ -17,8 +17,11 @@ You can choose between two methods on how to generate the world with TerraformGe
 1. Turn off the server if it is running
 2. Open the `bukkit.yml` and add the following info to it.  
    ```yaml
-   # By default does this section not exist within the bukkit.yml
-   # and you have to add it yourself.
+   #
+   # NOTE:
+   # This section does by default NOT exist in your bukkit.yml
+   # You have to add it yourself.
+   #
    worlds:
        <world_name>: # Replace <world_name> with the world name you want to use.
            generator: TerraformGenerator
@@ -33,7 +36,7 @@ You can choose between two methods on how to generate the world with TerraformGe
 This method requires the usage of a World Management plugin.  
 In this example are we using Multiverse-Core. TerraformGenerator *should* work with any other World Manager, but we won't guarantee it!
 
-Before creating the world, make sure it doesn't exist already. If it does will you need to delete it using `/mvdelete <world>` followed by `/mvconfirm`.  
+Before creating the world, make sure it doesn't exist already. If it does will you need to delete it using `/mvdelete <world>` followed by `/mvconfirm` (This won't work with default worlds. Use the first method for those instead).  
 To create a world with TerraformGenerator, execute `/mvcreate <world> normal -g TerraformGenerator` where `<world>` is the name of the world to create.
 
 ## Step three: Pre-generate the world (Optional)
