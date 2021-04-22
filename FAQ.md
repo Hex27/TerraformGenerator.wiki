@@ -42,9 +42,9 @@ Pre-generation is pre-emptively generating your world's chunks up to a certain w
 
 * [Fast Chunk Pregenerator](https://www.spigotmc.org/resources/fast-chunk-pregenerator.74429/) - `/fcp start <radius> [worldName]`
 * [Chunkmaster](https://www.spigotmc.org/resources/chunkmaster.71351/) - `/chm generate [worldName] <radius> `
-* [Chunky](https://www.spigotmc.org/resources/chunky.81534/) - `/chunky radius <radius>` then `/chunky start`
+* [Chunky](https://www.spigotmc.org/resources/chunky.81534/) - `/chunky shape <shape>`, `/chunky center <x> <z>`, `/chunky radius <radius>` and lastly, `/chunky start`
 
-The commands listed _can_ be used. However, we recommend taking a look at their respective wiki/spigot page for more information. Pre-generating the world may take some time, and a bit of resources. Don't pre-generate while players are online.
+The commands listed _can_ be used. However, we recommend taking a look at their respective wiki/spigot page for more information. Pre-generating the world may take some time and a bit of resources. Don't pre-generate while players are online.
 
 ***
 
