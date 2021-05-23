@@ -50,7 +50,7 @@ Dense shrubbery and trees.
 
 ## Dark Forest
 
-![](http://imgur.com/UMiJtC6.png)
+![](https://imgur.com/ZrCwK0X.png)
 
 Dark and dense forest. Large roots crawl across the forest floor and large mushrooms spawn here. 
 
@@ -121,13 +121,13 @@ Desert mountains will spawn yellow concrete powder and concrete by default. Conf
 
 ## Rocky Mountains
 
-![](https://imgur.com/mWzi6CM.png)
+![](https://imgur.com/kUo5NSt.png)
 
 Most common mountain type. Exposes some stone, along with grass and dirt.
 
 ## Snowy Mountains
 
-![](https://imgur.com/QvI0PJt.png)
+![](https://imgur.com/c3keHec.png)
 
 Bare, snowy mountains. Likely subject to change as it is way too plain.
 
@@ -154,6 +154,8 @@ Stone spikes with some iron and obsidian spawn in these oceans. Meant to be a ra
 Corals can spawn here
 
 ## Ocean
+
+![](https://imgur.com/1MBxu9V.png)
 
 Standard-issue ocean with teeming plant life.
 
