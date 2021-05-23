@@ -107,7 +107,7 @@ By default, these are a little rare. There may be a few things that will change 
 
 ## Birch Mountains
 
-![](https://imgur.com/kPdZJhQ.png)
+![](https://imgur.com/ghRiQv2.png)
 
 Spawns large and small Birch fractal trees. Sometimes may snow. 
 
