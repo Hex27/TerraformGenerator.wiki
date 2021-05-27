@@ -31,13 +31,14 @@ You can choose between two methods on how to generate the world with TerraformGe
 
 ### Method two
 
-**Do method one first.**
+*This method requires a World-Management plugin to be installed and enabled on your server.  
+In our example will we use Multiverse-Core. Terraform Generator may work with other World-managers but we won't guarantee it!*
 
-This method requires the usage of a World Management plugin.  
-In this example are we using Multiverse-Core. TerraformGenerator *should* work with any other World Manager, but we won't guarantee it!
-
-Before creating the world, make sure it doesn't exist already. If it does will you need to delete it using `/mvdelete <world>` followed by `/mvconfirm` (This won't work with default worlds. Use the first method for those instead).  
-To create a world with TerraformGenerator, execute `/mvcreate <world> normal -g TerraformGenerator` where `<world>` is the name of the world to create.
+1. **Make sure you did the steps of the [first method](#method-one) before you continue.**
+2. Make sure that the World-Manager is enabled (Shows up green in the `/plugins` list).
+3. When a World with your selected name already exists, delete it with `/mvdelete <world>` followed by `/mvconfirm`
+   - Note that this won't work with default worlds and requires a stop of your server and manual deletion of the world!
+4. Create the world using `/mvcreate <world> normal -g TerraformGenerator` where `<world>` is the name of the world you defined in [the first method](#method-one)
 
 ## Step three: Pre-generate the world (Optional)
 It's recommended but not necessary to pre-generate your world using a plugin.  
