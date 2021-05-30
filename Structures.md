@@ -288,3 +288,10 @@ Spawns a schematic house with some randomisations (cobblestone randomised with m
 ## Animal Farm
 
 Spawns a schematic house that is surrounded by animal pens. The animal pens are notorious for spawning in stupid locations, so please do report any weirdness if you find it. 
+
+## Outposts
+
+![](https://imgur.com/WlTTIkL.png)
+![](https://imgur.com/L7w3X83.png)
+
+Spawns a core watchtower that consists of 3 schematics, then populates the close surroundings with procedural tents, campfires, cages and log piles. The entire area is then surrounded with a stake wall
