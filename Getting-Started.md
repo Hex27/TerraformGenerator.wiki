@@ -32,6 +32,7 @@ You can choose between two methods on how to generate the world with TerraformGe
 ### Method two
 
 *This method requires a World-Management plugin to be installed and enabled on your server.  
+*Multiverse has been known to cause a few weird issues. Follow the instructions very precisely.*
 In our example will we use Multiverse-Core. Terraform Generator may work with other World-managers but we won't guarantee it!*
 
 1. **Make sure you did the steps of the [first method](#method-one) before you continue.**
