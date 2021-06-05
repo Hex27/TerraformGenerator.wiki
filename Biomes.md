@@ -186,3 +186,9 @@ Similar spawning mechanics compared to Oceans. Also spawns a configurable amount
 ## Frozen River
 
 Similar spawning mechanics compared to Frozen Oceans. Also spawns a configurable amount of clay.
+
+## Oasis River
+
+![](https://imgur.com/fpHJnTm.png)
+
+Spawns in desert and badlands rivers.
