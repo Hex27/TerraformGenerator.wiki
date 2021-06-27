@@ -35,6 +35,12 @@ Refers to any land that isn't considered a mountain.
 
 ![](https://imgur.com/r5e2z84.png)
 
+## Muddy Bog
+
+![](https://imgur.com/YXhNFLj.png)
+
+The first terraformgenerator biome to use custom biome colours. Has a yellowish sky and fog colour.
+
 ## Bamboo Forest
 
 ![](https://imgur.com/PAeM9eH.png)
