@@ -1,4 +1,4 @@
-# Village
+# Villages
 
 ![](https://imgur.com/jZzvR1W.png)
 ![](https://imgur.com/Li0bxy8.png)
