@@ -4,7 +4,11 @@ TerraformGenerator is currently marked as an alpha project. That doesn't mean th
 
 Many server owners currently run TerraformGenerator with no major problems. The plugin has generally been stable, so there shouldn't be major bugs that persist for too long. **However, because the plugin is in alpha, it is still the server owner's responsibility to fully pre-generate, then check through the world.**
 
-Different servers have different requirements, so if you want to deploy TerraformGenerator on a live server, be very prepared to ensure that every requirement that you have is met by the plugin *before* releasing to your player base.
+Different servers have different requirements, so if you want to deploy TerraformGenerator on a live server, be very prepared to ensure that every requirement that you have is met by the plugin *before* releasing your server to your player base.
+
+## What RAM/CPU do I need to run this plugin?
+
+I test the plugin on bare metal, with 3GB ram and an Intel i7 (i7-10510U CPU @ 1.80GHz 2.30 GHz). However, this isn't listed on the spigot page because the plugin is not specially optimised to work on low specs. Additionally, many servers tend to be cloud-hosted, and sometimes server hosts share resources, so their stated resources are not always what you're using. This is especially bad for this plugin as its world generation can be much slower than vanilla's. Solve server load issues regarding world generation by pregenerating.
 
 ## Plugin not working
 
