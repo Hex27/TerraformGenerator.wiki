@@ -1,3 +1,23 @@
+# Mansions
+
+![](https://imgur.com/dluHDIU.png)
+
+Massive dungeons that spawn in dark oak forests. They can contain many different types of rooms, and will spawn a mass of Vindicators and Evokers. Killing these defenders will not cause them to respawn. Mansions have 3 levels, the ground floor, the second floor, as well as a closed-off attic.
+
+## Grand Stairway
+
+![](https://imgur.com/umecgmz.png)
+
+Spans 2 levels, connects the ground and second floor. This will always spawn. 
+
+## Forge
+
+![](https://imgur.com/pkQwbnG.png)
+
+## Library
+
+![](https://imgur.com/b5qIiPd.png)
+
 # Villages
 
 ![](https://imgur.com/jZzvR1W.png)
@@ -289,7 +309,7 @@ Spawns a schematic house with some randomisations (cobblestone randomised with m
 
 Spawns a schematic house that is surrounded by animal pens. The animal pens are notorious for spawning in stupid locations, so please do report any weirdness if you find it. 
 
-## Outposts
+# Outposts
 
 ![](https://imgur.com/WlTTIkL.png)
 ![](https://imgur.com/L7w3X83.png)
