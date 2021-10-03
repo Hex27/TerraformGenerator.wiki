@@ -70,7 +70,7 @@ Spawns small and large fractal oak trees, and spawns grass paths and shrubbery.
 
 ## Ice Spikes
 
-![](https://imgur.com/CIwb3Ny.png)
+![](https://imgur.com/s3VLAX4.png)
 
 Icy spikes spawn here, along with Animal Farm village houses.
 
