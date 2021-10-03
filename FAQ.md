@@ -116,3 +116,17 @@ Apart from that, it depends on developer discretion.
 **Q:** Is there an ETA for X feature?
 
 **A:** TerraformGenerator isn't a full time project by any means, and all the developers working on it are doing it in their own (possibly volatile) free time. As a result, there will not be an official ETA for anything, and any ETAs given are not guarantees or promises.
+
+## Configuration
+
+***
+
+**Q:** How can I increase Biome size?
+
+**A:** Increase biome.biomesection-bitshifts in config. By default (with a value of 7), one biome section is 128 (2 pow 7) blocks wide. 
+
+***
+
+**Q:** How can I make all structures more frequent?
+
+**A:** Decrease structures.technical.megachunk.numbiomesections. The default is 4 biome sections wide (1 structure every 512x512 blocks)
