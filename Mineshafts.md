@@ -26,6 +26,9 @@ An open room with a lot of webbing and one cave spider spawner.
 
 # Badlands Mine
 
+![](https://imgur.com/flGWq12.png)
+![](https://imgur.com/kPRNf8u.png)
+
 Similar to mineshafts, but spawns with a dark oak theme. Badlands mines will have a surface entrance that extrudes out of badlands plateaus. The shaft down from this surface entrance can spawn various ore platforms and one ore lift at the bottom.
 
-The mineshaft at the bottom tends to be smaller. For now badlands mineshafts can overlap with normal mineshafts.
+The mineshaft at the bottom tends to be smaller. 
