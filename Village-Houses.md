@@ -12,4 +12,6 @@ Spawns a schematic house with some randomisations (cobblestone randomised with m
 
 ## Animal Farm
 
+![](https://imgur.com/yi7gOVG.png)
+
 Spawns a schematic house that is surrounded by animal pens. The animal pens are notorious for spawning in stupid locations, so please do report any weirdness if you find it. 
