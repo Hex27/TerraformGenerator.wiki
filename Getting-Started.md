@@ -2,6 +2,10 @@
 
 # Installation
 
+## Prerequisites
+
+Ensure that you have at least Java 11.
+
 ## Step one: Install TerraformGenerator
 Make sure that you have installed the latest version of [TerraformGenerator].  
 To do that, stop your server and upload the jar file to the `plugins` directory of your server. Afterwards, can you start your server again.
