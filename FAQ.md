@@ -131,6 +131,8 @@ Apart from that, it depends on developer discretion.
 
 **A:** Decrease structures.technical.megachunk.numbiomesections. The default is 4 biome sections wide (1 structure every 512x512 blocks)
 
+***
+
 **Q:** Can I remove the plugin after I've pregenerated the world?
 
 **A:** Structure locating (including eye of enders and cartographers) will break, and biomes that use custom colours will revert back to vanilla colours. If that's fine, you can remove the plugin. Monuments and Pillager watchtowers will continue to spawn their respective monsters even without the plugin.
