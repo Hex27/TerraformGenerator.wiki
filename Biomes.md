@@ -209,6 +209,12 @@ Dark biome with wide swamp trees. Witch huts can spawn here. Spawns a configurab
 
 An ocean that spawns in hot areas like near deserts.
 
+## Mushroom Islands
+
+![](https://imgur.com/0Y974mJ.png)
+
+Classified as an ocean because it is used that way in code.
+
 # Uncategorised
 
 Extra biomes that don't quite fit anywhere
