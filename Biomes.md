@@ -92,6 +92,11 @@ Plains with large stone decorations protruding from the ground.
 
 Tall grass on most tiles. Acacia trees spawn here, along with very large Baobab trees
 
+## Cherry Grove
+![](https://imgur.com/OMOmvpD.png)
+
+A biome which registers a custom biome to create pink-ish leaves. I've tried to make the leaves more vibrant, but Minecraft tints leaves gray, which gives the leaves a slightly weird look.
+
 ## Snowy Taiga
 ![](https://imgur.com/HPfoOkC.png)
 
@@ -106,6 +111,12 @@ Spawns frozen trees. Mostly bare snow surfaces.
 ![](https://imgur.com/A17t8HI.png)
 
 Spawns cone-shaped large Spruce trees, as well as umbrella-like small spruce trees.
+
+## Gorge
+
+![](https://imgur.com/uFBoDDc.png)
+
+A large and more extreme version of Eroded Plains. Gorges will carve open ravines with water and rocks at the bottom. Adjacent rivers and oceans can form small waterfalls.
 
 # Mountains
 
@@ -136,6 +147,29 @@ Most common mountain type. Exposes some stone, along with grass and dirt.
 ![](https://imgur.com/c3keHec.png)
 
 Bare, snowy mountains. Likely subject to change as it is way too plain.
+
+## Jagged Mountains
+
+![](https://imgur.com/AyBMKco.png)
+
+Rocky peak mountains. Can spawn snow like snowy mountains
+
+## Painted Hills
+
+![](https://imgur.com/Gf1AaO7.png)
+
+Spawns in Hot Vegetation climates.
+
+## Shattered Savanna
+
+![](https://imgur.com/Bm1Ba9h.png)
+
+## Forested Mountains
+
+![](https://imgur.com/ETFkpFn.png)
+![](https://imgur.com/6mwWXKR.png)
+
+Jungle mountains. Rivers can carve into the mountains, creating underground rivers with glowing flora.
 
 # Oceans
 
