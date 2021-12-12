@@ -83,6 +83,7 @@ Standard grassy plains. Decorated with small trees and flowers.
 ## Eroded Plains
 
 ![](https://i.imgur.com/cpUyduD.jpg)
+![](https://imgur.com/cfTd4TL.png)
 
 Plains with large stone decorations protruding from the ground.
 
