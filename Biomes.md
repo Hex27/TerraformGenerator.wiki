@@ -106,6 +106,8 @@ Looks like a regular Taiga, but snowy.
 
 ## Snowy Wastelands
 
+![](https://imgur.com/GH3DqtO.png)
+
 Spawns frozen trees. Mostly bare snow surfaces.
 
 ## Taiga
