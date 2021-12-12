@@ -99,6 +99,7 @@ A biome which registers a custom biome to create pink-ish leaves. I've tried to 
 
 ## Snowy Taiga
 ![](https://imgur.com/HPfoOkC.png)
+![](https://imgur.com/FJzDWM0.png)
 
 Looks like a regular Taiga, but snowy.
 
@@ -108,13 +109,15 @@ Spawns frozen trees. Mostly bare snow surfaces.
 
 ## Taiga
 
-![](https://imgur.com/A17t8HI.png)
+![](https://imgur.com/38nGdI7.png)
 
 Spawns cone-shaped large Spruce trees, as well as umbrella-like small spruce trees.
 
 ## Gorge
 
 ![](https://imgur.com/uFBoDDc.png)
+![](https://imgur.com/TEtVOi3.png)
+![](https://imgur.com/yXmKKHy.png)
 
 A large and more extreme version of Eroded Plains. Gorges will carve open ravines with water and rocks at the bottom. Adjacent rivers and oceans can form small waterfalls.
 
@@ -185,7 +188,7 @@ Just an ocean with lesser plant life. Also quite plain, subject to change.
 
 ## Black Ocean
 
-![](https://imgur.com/sFu6fnT.png)
+![](https://imgur.com/yglUSpC.png)
 
 Stone spikes with some iron and obsidian spawn in these oceans. Meant to be a rare biome.
 
@@ -202,6 +205,7 @@ Standard-issue ocean with teeming plant life.
 ## Swamp
 
 ![](https://imgur.com/tqiuYXs.png)
+![](https://imgur.com/Qn5A25Q.png)
 
 Dark biome with wide swamp trees. Witch huts can spawn here. Spawns a configurable amount of clay.
 
@@ -238,3 +242,11 @@ Similar spawning mechanics compared to Frozen Oceans. Also spawns a configurable
 ![](https://imgur.com/fpHJnTm.png)
 
 Spawns in desert and badlands rivers.
+
+# Caves
+
+TerraformGenerator primarily uses vanilla's cave system to create cave shapes, but it does add more decorations, such as stalactites and stalagmites.
+
+![](https://imgur.com/8qeAZAt.png)
+![](https://imgur.com/SoqPKyK.png)
+![](https://imgur.com/RhUVAid.png)
