@@ -193,7 +193,7 @@ Just an ocean with lesser plant life. Also quite plain, subject to change.
 
 ![](https://imgur.com/yglUSpC.png)
 
-Stone spikes with some iron and obsidian spawn in these oceans. Meant to be a rare biome.
+Stone spikes spawn in these oceans. Meant to be a rare biome.
 
 ## Lukewarm Ocean
 
