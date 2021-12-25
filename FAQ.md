@@ -6,6 +6,12 @@ Many server owners currently run TerraformGenerator with no major problems. The 
 
 Different servers have different requirements, so if you want to deploy TerraformGenerator on a live server, be very prepared to ensure that every requirement that you have is met by the plugin *before* releasing your server to your player base.
 
+## What is the difference between [TerraformGenerator Alpha](https://www.spigotmc.org/resources/terraformgenerator-alpha.75132/) and [TerraformGenerator Premium](https://www.spigotmc.org/resources/terraformgenerator-premium.98309/)Premium?
+
+Nothing.
+
+TerraformGenerator will always be free and open source. I added a premium version because the free one was giving about $20 a year in donations. The two versions are exactly the same and buying TerraformGenerator Premium is just a means to support development. 
+
 ## What RAM/CPU do I need to run this plugin?
 
 I test the plugin on bare metal, with 3GB ram and an Intel i7 (i7-10510U CPU @ 1.80GHz 2.30 GHz). However, this isn't listed on the spigot page because the plugin is not specially optimised to work on low specs. Additionally, many servers tend to be cloud-hosted, and sometimes server hosts share resources, so their stated resources are not always what you're using. This is especially bad for this plugin as its world generation can be much slower than vanilla's. Solve server load issues regarding world generation by pregenerating.
