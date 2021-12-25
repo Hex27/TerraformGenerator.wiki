@@ -6,7 +6,7 @@ Many server owners currently run TerraformGenerator with no major problems. The 
 
 Different servers have different requirements, so if you want to deploy TerraformGenerator on a live server, be very prepared to ensure that every requirement that you have is met by the plugin *before* releasing your server to your player base.
 
-## What is the difference between [TerraformGenerator Alpha](https://www.spigotmc.org/resources/terraformgenerator-alpha.75132/) and [TerraformGenerator Premium](https://www.spigotmc.org/resources/terraformgenerator-premium.98309/)Premium?
+## What is the difference between [TerraformGenerator Alpha](https://www.spigotmc.org/resources/terraformgenerator-alpha.75132/) and [TerraformGenerator Premium](https://www.spigotmc.org/resources/terraformgenerator-premium.98309/)?
 
 Nothing.
 
