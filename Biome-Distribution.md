@@ -31,11 +31,12 @@ climate:
 
 They represent a graph that looks like this
 ![](https://imgur.com/ctDR363.png)
+_Biomes may not be up to date, this just shows the general idea of things_
 
 Transition has the lowest priority, so while its moisture and temperature span the entire graph, it will be covered by other climates.
 
 The corner climates have highest priority and will always override the others (snowy, hot barren, humid vegetation)
 
-As such, if you want to shrink Dry Vegetation, you can raise minimum-temperature by a little and see if it works.
+As such, if you want to shrink the Dry Vegetation climate, you can raise minimum-temperature for dry vegetation by a little and see if it works.
 
 An easy way to visualize the changes without flying around the world is to run the */terra biomedistrib* command from console. This command requires that you enable extended commands in config, but it will help you see how common all the biomes are.
