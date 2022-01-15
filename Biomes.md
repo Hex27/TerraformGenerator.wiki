@@ -68,6 +68,13 @@ Dark and dense forest. Large roots crawl across the forest floor and large mushr
 
 Spawns small and large fractal oak trees, and spawns grass paths and shrubbery. 
 
+## Scarlet Firest
+
+![](https://imgur.com/5fKAh7a.png)
+![](https://imgur.com/q0SumQf.png)
+
+A sparse forest which sports birch trees with red leaves.
+
 ## Ice Spikes
 
 ![](https://imgur.com/s3VLAX4.png)
