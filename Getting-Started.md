@@ -4,7 +4,7 @@
 
 ## Prerequisites
 
-Ensure that you have at least Java 11.
+Ensure that you have at least Java 16.
 
 ## Step one: Install TerraformGenerator
 Make sure that you have installed the latest version of [TerraformGenerator].  
