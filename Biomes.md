@@ -131,6 +131,13 @@ Spawns cone-shaped large Spruce trees, as well as umbrella-like small spruce tre
 
 A large and more extreme version of Eroded Plains. Gorges will carve open ravines with water and rocks at the bottom. Adjacent rivers and oceans can form small waterfalls.
 
+## Arched Cliffs
+
+![](https://imgur.com/iwWlKsa.png)
+![](https://imgur.com/pqjkT4T.png)
+
+Spawns large elevated platforms, with concave arcs in the cliffs. Sometimes this results in a semi-floating island.
+
 # Mountains
 
 By default, these are a little rare. There may be a few things that will change with mountains in the future, as they are currently quite plain.
