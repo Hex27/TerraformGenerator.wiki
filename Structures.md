@@ -1,6 +1,7 @@
 # Structure List
 
 * [Large Caves](https://github.com/Hex27/TerraformGenerator/wiki/Large-Caves)
+* [Catacombs](https://github.com/Hex27/TerraformGenerator/wiki/Catacombs)
 * [Mansions](https://github.com/Hex27/TerraformGenerator/wiki/Mansions)
 * [Mineshafts](https://github.com/Hex27/TerraformGenerator/wiki/Mineshafts)
 * [Monuments](https://github.com/Hex27/TerraformGenerator/wiki/Monuments)
