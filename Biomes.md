@@ -94,6 +94,12 @@ Standard grassy plains. Decorated with small trees and flowers.
 
 Plains with large stone decorations protruding from the ground.
 
+## Elevated Plains
+
+![](https://imgur.com/7ONrgbE.png)
+
+Plains with a higher elevation. Steeper sides have a granite-diorite-andesite pattern to them. Oak variants of taiga trees grow here.
+
 ## Savanna
 
 ![](https://imgur.com/DJ055yz.png)
