@@ -1,6 +1,12 @@
 # Village Houses
 
-The original plan was to replace villages as a whole with Village Houses, but due to popular demand, they will likely co-exist in future. 
+Village houses spawn in adverse areas where Villages don't.
+
+## Mountain House
+
+![](https://imgur.com/FaxDo6B.png)
+
+Mountain houses spawn on rocky mountains. Some amount of area correction will occur for mountain houses because mountains are especially uneven and bad for houses. Schematic donated by [ddddddnikita](https://www.spigotmc.org/members/ddddddnikita.841616/)
 
 ## Farmhouse
 
