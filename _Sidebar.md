@@ -17,3 +17,5 @@
 * **[Structures](https://github.com/Hex27/TerraformGenerator/wiki/Structures)**
 
 * **[Technical Generation Process](https://github.com/Hex27/TerraformGenerator/wiki/Generation-Process)**
+
+* **[Known Issues](https://github.com/Hex27/TerraformGenerator/wiki/Known-Issues)**
