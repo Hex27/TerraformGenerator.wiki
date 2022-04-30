@@ -11,3 +11,4 @@
 * [Strongholds](https://github.com/Hex27/TerraformGenerator/wiki/Strongholds)
 * [Village Houses](https://github.com/Hex27/TerraformGenerator/wiki/Village-Houses)
 * [Villages](https://github.com/Hex27/TerraformGenerator/wiki/Villages)
+* [Igloo](https://github.com/Hex27/TerraformGenerator/wiki/Igloo)
