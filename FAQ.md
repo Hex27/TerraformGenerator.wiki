@@ -77,7 +77,7 @@ If you get this message during pre-generation, you can apply the fix below if it
 
 If you didn't pre-generate, and you're getting this error, go pre-generate. **If you did not pre-generate, do not apply the fix below, it will not fix your lag. Pregeneration is the only way to fix lag caused by TerraformGenerator.**
 
-You can suppress this stack trace by making the following changes in paper.yml:
+You can suppress this stack trace by making the following changes in paper-global.yml in the config folder (or paper.yml if you’re on a version older than 1.19):
 ```
   watchdog:
     early-warning-every: 5000000
