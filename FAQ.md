@@ -87,6 +87,22 @@ This will effectively disable watchdog. After you're done with all the world gen
 
 The watchdog is meant to detect sources of lag and to stop the server if it detects a long freeze. World generation is already known to be a laggy process, so we don't want watchdog warning us that world generation is laggy. So while pre-generating, it may be a good idea to suppress watchdog, especially if your machine has very little memory or a slow cpu.
 
+### Text Encoding Startup Failure
+
+Some Java VMs have a non-utf8 text encoding, which may cause some problems with loading. An error will look like so (notice the non-ascii i):
+```
+net.minecraft.ResourceKeyInvalidException: Non [a-z0-9/._-] character in path of location: terraformgenerator:crystallıne_cluster
+```
+
+The solution is to add these flags to your JVM:
+```
+-Dfile.encoding=UTF-8 -Duser.language=en
+```
+
+### /reload
+
+Don't use /reload. Terraformgenerator (along with many other complex plugins) will break when you do so.
+
 ### Server crashes
 
 If the errors result in players being kicked out because the server is shutting down, or you get an internal error of some sort, you have probably encountered a bug. You can get support and report bugs in discord. 
