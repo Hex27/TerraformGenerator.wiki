@@ -129,7 +129,24 @@ Apart from that, it depends on developer discretion.
 
 **Q:** How can I increase Biome size?
 
-**A:** Increase biome.biomesection-bitshifts in config. By default (with a value of 7), one biome section is 128 (2 pow 7) blocks wide. 
+**A:** Increase biome.biomesection-bitshifts in config. By default (with a value of 7), one biome section is 128 (2 pow 7) blocks wide. You cannot increase this number by too much, the plugin tries to optimise generation based on section size. That means that there exists an upper bound based on how much memory the server has. I recommend that you only change this value by 1 or 2.
+
+***
+
+**Q:** I want to make the whole world one biome
+
+**A:** The plugin does not support a lot of customisation, so it isn't possible to make the world one biome. It is minimally one of every type of biome. For example, take this config:
+
+```yaml
+ single:
+    highmountain: BADLANDS_CANYON_PEAK
+    land: DESERT
+    ocean: DRY_OCEAN
+    mountain: BADLANDS_CANYON
+    deepocean: DEEP_DRY_OCEAN
+```
+
+This will make all flat biomes deserts, all oceans dry oceans and all mountains badlands canyons. You can't have a world where there are only mountains, or only deserts etc. This is as close as you can get to a world that is only desert. You can find a list of biomes in the source code [here](https://github.com/Hex27/TerraformGenerator/blob/master/common/src/main/java/org/terraform/biome/BiomeBank.java).
 
 ***
 
