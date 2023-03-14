@@ -149,6 +149,12 @@ Apart from that, it depends on developer discretion.
 
 ***
 
+**Q:** I want to make 0,0 flat so I can build spawn
+
+**A:** Set heightmap.spawn-flat-radius to your radius in blocks. This radius from 0,0 will be a uniform-ish level and rivers and trees will not spawn in this radius. It does not have a fantastic blend with the surroundings on the edges of the radius and may need manual fixing from builders.
+
+***
+
 **Q:** I want to make the whole world one biome
 
 **A:** The plugin does not support a lot of customisation, so it isn't possible to make the world one biome. It is minimally one of every type of biome. For example, take this config:
