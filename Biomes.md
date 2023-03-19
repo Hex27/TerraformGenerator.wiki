@@ -137,6 +137,11 @@ Spawns cone-shaped large Spruce trees, as well as umbrella-like small spruce tre
 
 A large and more extreme version of Eroded Plains. Gorges will carve open ravines with water and rocks at the bottom. Adjacent rivers and oceans can form small waterfalls.
 
+## Petrified Cliffs
+![](https://imgur.com/5u5nBhU.png)
+
+Protrusions of rock from the ground, along with rock trees.
+
 ## Arched Cliffs
 
 ![](https://imgur.com/iwWlKsa.png)
