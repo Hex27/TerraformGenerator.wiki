@@ -1,12 +1,10 @@
-## Can I use this plugin? What does alpha mean here?
+## What happened to the "alpha" tag? Did anything significant change with the plugin?
 
-TerraformGenerator is currently marked as an alpha project. That doesn't mean that there are major bugs present all the time, it just means that the plugin is currently under active development for core features, so it *will* be changing relatively frequently.
+No significant change occurred for the removal of the alpha tag. TerraformGenerator was marked as an alpha project. That didn't mean that there were major bugs present all the time, it just used to mean that the plugin was currently under active development for core features. However, core features (not counting new structures etc) have remained the same for a very long time and the alpha tag had lost its meaning. 
 
-Many server owners currently run TerraformGenerator with no major problems. The plugin has generally been stable, so there shouldn't be major bugs that persist for too long. **However, because the plugin is in alpha, it is still the server owner's responsibility to fully pre-generate, then check through the world.**
+Server owners are still expected to test their generation thoroughly to check it against their server's needs regardless of whether or not the plugin is in alpha. TerraformGenerator takes a while to pregenerate as it processes chunks more slowly than vanilla. This makes mistakes identified later on annoying to fix.
 
-Different servers have different requirements, so if you want to deploy TerraformGenerator on a live server, be very prepared to ensure that every requirement that you have is met by the plugin *before* releasing your server to your player base.
-
-## What is the difference between [TerraformGenerator Alpha](https://www.spigotmc.org/resources/terraformgenerator-alpha.75132/) and [TerraformGenerator Premium](https://www.spigotmc.org/resources/terraformgenerator-premium.98309/)?
+## What is the difference between [TerraformGenerator](https://www.spigotmc.org/resources/terraformgenerator-1-16-5-1-20-1.75132/) and [TerraformGenerator Premium](https://www.spigotmc.org/resources/terraformgenerator-premium.98309/)?
 
 Nothing.
 
