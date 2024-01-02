@@ -11,7 +11,7 @@ Make sure that you have installed the latest version of [TerraformGenerator].
 To do that, stop your server and upload the jar file to the `plugins` directory of your server. Afterwards, can you start your server again.
 
 Please note that some server types like CraftBukkit may not work with TerraformGenerator and can result in a crash of your server.  
-To prevent this do we recommend the usage of either Spigot or PaperMC (The later one is more recommended).
+To prevent this do we recommend the usage of either Spigot or PaperMC (The latter one is more recommended).
 
 ## Step two: Create the world
 You can choose between two methods on how to generate the world with TerraformGenerator
