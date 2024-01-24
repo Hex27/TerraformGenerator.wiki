@@ -147,6 +147,16 @@ Apart from that, it depends on developer discretion.
 
 ***
 
+**Q:** How do I disable biome X
+
+**A:** There is a "weight" option for each biome in the config. This number represents a biome's relative frequency within its climate. For example, the hot barren climate has 2 flat biomes: deserts and badlands. A weight of 6 for deserts and a weight of 1 for badlands means that 1/7 of all flat biomes in hot barren climates will be badlands (and the rest deserts)
+
+Setting badlands' weight to 0 will "disable" badlands.
+
+Do not set all the biome weights within a single climate to 0, it won't work. 
+
+***
+
 **Q:** I want to make 0,0 flat so I can build spawn
 
 **A:** Set heightmap.spawn-flat-radius to your radius in blocks. This radius from 0,0 will be a uniform-ish level and rivers and trees will not spawn in this radius. It does not have a fantastic blend with the surroundings on the edges of the radius and may need manual fixing from builders.
