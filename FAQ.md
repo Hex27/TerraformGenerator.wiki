@@ -189,3 +189,11 @@ This will make all flat biomes deserts, all oceans dry oceans and all mountains 
 **Q:** Can I remove the plugin after I've pregenerated the world?
 
 **A:** Structure locating (including eye of enders and cartographers) will break, and biomes that use custom colours will revert back to vanilla colours. If that's fine, you can remove the plugin. Monuments and Pillager watchtowers will continue to spawn their respective monsters even without the plugin.
+
+***
+
+**Q:** Does TerraformGenerator add custom biomes? What are their in-game tags?
+
+**A:** Yes it does. Most biomes will re-use vanilla biomes (though not literally all the biomes, so that achievement where you visit every biome doesn't actually work with the plugin). However, there are some custom biome colour biomes that the plugin will add. You can find a list in the code [here](https://github.com/Hex27/TerraformGenerator/blob/master/common/src/main/java/org/terraform/biome/custombiomes/CustomBiomeType.java).
+
+For example, a tag would look like `terraformgenerator:muddy_bog`
