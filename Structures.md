@@ -1,5 +1,7 @@
 # Structure List
 
+These structures are fully custom compared to vanilla
+
 * [Ancient Cities](https://github.com/Hex27/TerraformGenerator/wiki/Ancient-City)
 * [Large Caves](https://github.com/Hex27/TerraformGenerator/wiki/Large-Caves)
 * [Catacombs](https://github.com/Hex27/TerraformGenerator/wiki/Catacombs)
@@ -13,3 +15,9 @@
 * [Village Houses](https://github.com/Hex27/TerraformGenerator/wiki/Village-Houses)
 * [Villages](https://github.com/Hex27/TerraformGenerator/wiki/Villages)
 * [Igloo](https://github.com/Hex27/TerraformGenerator/wiki/Igloo)
+
+# Vanilla Structures
+
+TerraformGenerator will generate the following vanilla structures as they are in the base game.
+
+* Trial Chambers
