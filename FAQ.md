@@ -87,6 +87,8 @@ The watchdog is meant to detect sources of lag and to stop the server if it dete
 
 ### Text Encoding Startup Failure
 
+**As for version 16.1.1, a fix was implemented by a contributor that patches this problem entirely. If you still see this problem in 16.1.1 or newer, please report it in issues or in the discord.**
+
 Some Java VMs have a non-utf8 text encoding, which may cause some problems with loading. An error will look like so (notice the non-ascii i):
 ```
 net.minecraft.ResourceKeyInvalidException: Non [a-z0-9/._-] character in path of location: terraformgenerator:crystallıne_cluster
