@@ -2,7 +2,7 @@
 
 These structures are fully custom compared to vanilla
 
-*[Trail Ruins](https://github.com/Hex27/TerraformGenerator/wiki/Trail-Ruins)
+* [Trail Ruins](https://github.com/Hex27/TerraformGenerator/wiki/Trail-Ruins)
 * [Ancient Cities](https://github.com/Hex27/TerraformGenerator/wiki/Ancient-City)
 * [Large Caves](https://github.com/Hex27/TerraformGenerator/wiki/Large-Caves)
 * [Catacombs](https://github.com/Hex27/TerraformGenerator/wiki/Catacombs)
