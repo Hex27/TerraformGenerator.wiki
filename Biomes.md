@@ -60,6 +60,12 @@ Dense shrubbery and trees.
 
 Dark and dense forest. Large roots crawl across the forest floor and large mushrooms spawn here. 
 
+## Pale Forest
+
+![](https://imgur.com/wYerzcc.png)
+
+A dark forest variant without mushrooms, with the base Minecraft pale forest biome. Spawns Creaking Hearts.
+
 ## Forest
 
 ![](http://imgur.com/VpUNjoJ.png)
@@ -86,6 +92,12 @@ Icy spikes spawn here, along with Animal Farm village houses.
 ![](https://imgur.com/YQs3w1h.png)
 
 Standard grassy plains. Decorated with small trees and flowers.
+
+## Meadow
+
+![](https://imgur.com/p6XwtqQ.png)
+
+Normal plains, but with no trees, and large clusters of flowers
 
 ## Eroded Plains
 
