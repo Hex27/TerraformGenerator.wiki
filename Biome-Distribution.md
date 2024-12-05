@@ -30,7 +30,7 @@ climate:
 ```
 
 They represent a graph that looks like this
-![](https://imgur.com/ctDR363.png)
+![](https://imgur.com/F1JW5Zb.png)
 _Biomes may not be up to date, this just shows the general idea of things_
 
 Transition has the lowest priority, so while its moisture and temperature span the entire graph, it will be covered by other climates.
