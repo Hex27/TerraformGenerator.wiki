@@ -46,4 +46,4 @@ In our example will we use Multiverse-Core. Terraform Generator may work with ot
 2. Make sure that the World-Manager is enabled (Shows up green in the `/plugins` list).
 3. When a World with your selected name already exists, delete it with `/mvdelete <world>` followed by `/mvconfirm`
    - Note that this won't work with default worlds and requires a stop of your server and manual deletion of the world!
-4. Create the world using `/mvcreate <world> normal -g TerraformGenerator` where `<world>` is the name of the world you defined in [the first method](#method-one)
+4. Create the world using `/mvcreate <world> normal -g TerraformGenerator` where `<world>` is the name of the world you defined in bukkit.yml
