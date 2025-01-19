@@ -37,7 +37,7 @@ Please take a look at our [[FAQ|FAQ#pregenerating the world]] for a list of plug
 
 ## Using a World Management plugin.
 
-*Do not use these instructions if you only intend to have one world. World Managers are only for managing multiple worlds.*
+[!WARNING] Do not use these instructions if you only intend to have one world. World Managers are only for managing multiple worlds.*
 
 *Multiverse has been known to cause a few weird issues. Follow the instructions very precisely.*
 In our example will we use Multiverse-Core. Terraform Generator may work with other World-managers but we won't guarantee it!*
