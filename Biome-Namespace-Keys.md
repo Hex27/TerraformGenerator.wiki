@@ -39,7 +39,6 @@ minecraft:deep_lukewarm_ocean
 minecraft:lukewarm_ocean
 minecraft:meadow
 minecraft:swamp
-terraformgenerator:none
 terraformgenerator:muddy_bog
 terraformgenerator:cherry_grove
 terraformgenerator:scarlet_forest
