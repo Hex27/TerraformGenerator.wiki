@@ -14,6 +14,8 @@
 
 * **[Biomes](https://github.com/Hex27/TerraformGenerator/wiki/Biomes)**
 
+* **[Biome Namespace Keys](https://github.com/Hex27/TerraformGenerator/wiki/Biome-Namespace-Keys)**
+
 * **[Structures](https://github.com/Hex27/TerraformGenerator/wiki/Structures)**
 
 * **[Technical Generation Process](https://github.com/Hex27/TerraformGenerator/wiki/Generation-Process)**
