@@ -25,7 +25,7 @@ You can choose between two methods on how to generate the world with TerraformGe
    # You have to add it yourself.
    #
    worlds:
-     world_name:  # Replace <world_name> with the world name you want to use.
+     world_name:  # Replace world_name with the world name you want to use. Normally, this is just world
        generator: TerraformGenerator
    ```
 3. If present delete the folder of the world that you want TerraformGenerator to create.
