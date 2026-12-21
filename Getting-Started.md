@@ -19,23 +19,24 @@ You can choose between two methods on how to generate the world with TerraformGe
 1. Turn off the server if it is running
 2. **For paper >= 26.4**
 Open `config/paper-global.yml` and add the following info to it. It might not exist beforehand.  
-   ```yaml
-  world-generators:
-    world:
-      generator: TerraformGenerator
-   ```
+```yaml
+world-generators:
+  world:  # Replace world_name with the world name you want to use. Normally, this is just world
+    generator: TerraformGenerator
+```
 
-<details><summary>For (spigot) OR (paper < 26.4)</summary>Open the `bukkit.yml` and add the following info to it.  
-   ```yaml
-   #
-   # NOTE:
-   # This section does by default NOT exist in your bukkit.yml
-   # You have to add it yourself.
-   #
-   worlds:
-     world_name:  # Replace world_name with the world name you want to use. Normally, this is just world
-       generator: TerraformGenerator
-   ```</details>
+<details>
+<summary>For (spigot) OR (paper < 26.4)</summary>
+
+Open `bukkit.yml` and add the following info to it. It does not exist beforehand. 
+
+```yaml
+worlds:
+  world_name:
+    generator: TerraformGenerator
+```
+
+</details>
 3. If present delete the folder of the world that you want TerraformGenerator to create.
 4. Start your Server again.
 
