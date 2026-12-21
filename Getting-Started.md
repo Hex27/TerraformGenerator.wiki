@@ -52,8 +52,8 @@ Please take a look at our [[FAQ|FAQ#pregenerating the world]] for a list of plug
 *Multiverse has been known to cause a few weird issues. Follow the instructions very precisely.*
 In our example will we use Multiverse-Core. Terraform Generator may work with other World-managers but we won't guarantee it!*
 
-1. **Make sure you perform the necessary edits to bukkit.yml like in regular setup.**
+1. **Make sure you perform the necessary edits to paper-globa.yml or bukkit.yml like in regular setup.**
 2. Make sure that the World-Manager is enabled (Shows up green in the `/plugins` list).
 3. When a World with your selected name already exists, delete it with `/mvdelete <world>` followed by `/mvconfirm`
    - Note that this won't work with default worlds and requires a stop of your server and manual deletion of the world!
-4. Create the world using `/mvcreate <world> normal -g TerraformGenerator` where `<world>` is the name of the world you defined in bukkit.yml
+4. Create the world using `/mvcreate <world> normal -g TerraformGenerator` where `<world>` is the name of the world you defined in paper-global.yml or bukkit.yml 
