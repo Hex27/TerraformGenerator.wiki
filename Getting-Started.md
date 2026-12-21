@@ -17,7 +17,14 @@ To prevent this do we recommend the usage of either Spigot or PaperMC (The latte
 You can choose between two methods on how to generate the world with TerraformGenerator
 
 1. Turn off the server if it is running
-2. Open the `bukkit.yml` and add the following info to it.  
+2. <details><summary>For paper >= 26.4</summary>
+Open `config/paper-global.yml` and add the following info to it. It might not exist beforehand.  
+   ```yaml
+  world-generators:
+    world:
+      generator: TerraformGenerator
+   ```
+</details><details><summary>For (spigot) OR (paper < 26.4)</summary>Open the `bukkit.yml` and add the following info to it.  
    ```yaml
    #
    # NOTE:
@@ -27,7 +34,7 @@ You can choose between two methods on how to generate the world with TerraformGe
    worlds:
      world_name:  # Replace world_name with the world name you want to use. Normally, this is just world
        generator: TerraformGenerator
-   ```
+   ```</details>
 3. If present delete the folder of the world that you want TerraformGenerator to create.
 4. Start your Server again.
 
