@@ -21,7 +21,7 @@ You can choose between two methods on how to generate the world with TerraformGe
 Open `config/paper-global.yml` and add the following info to it. It might not exist beforehand.  
 ```yaml
 world-generators:
-  world:  # Replace world_name with the world name you want to use. Normally, this is just world
+  world:  # You can replace this with the world name you want to use. Normally, this is just world
     generator: TerraformGenerator
 ```
 
